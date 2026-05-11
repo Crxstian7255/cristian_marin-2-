@@ -1,0 +1,34 @@
+/* Configuración General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    /* Asegura legibilidad al 100% de zoom [cite: 21] */
+    line-height: 1.6;
+}
+
+/* Tipografía y Justificación [cite: 20, 22] */
+h3, h4, h5 {
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+p, ul {
+    text-align: justify;
+}
+
+/* Diseño de Componentes */
+.card {
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+.btn-primary {
+    padding: 10px;
+    font-weight: 600;
+}
+
+/* Estilo para el resumen de compra */
+#resumen .card {
+    background-color: #f0fdf4;
+    border: 2px solid #22c55e;
+}
